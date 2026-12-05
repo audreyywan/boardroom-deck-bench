@@ -39,8 +39,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 49,
-            "min_whitespace_ratio": 0.562
+            "max_words_per_slide": 78,
+            "min_whitespace_ratio": 0.506
           }
         },
         "overlays": [
@@ -72,9 +72,9 @@
             "invented_fonts": [],
             "used_gradients": 0,
             "missing_numbers": [],
-            "chart_max_rel_err": 0.0389,
-            "max_words_per_slide": 12,
-            "min_whitespace_ratio": 0.942
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 47,
+            "min_whitespace_ratio": 0.858
           }
         },
         "overlays": [
@@ -107,8 +107,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 17,
-            "min_whitespace_ratio": 0.928
+            "max_words_per_slide": 37,
+            "min_whitespace_ratio": 0.857
           }
         },
         "overlays": [
@@ -143,8 +143,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 30,
-            "min_whitespace_ratio": 0.874
+            "max_words_per_slide": 38,
+            "min_whitespace_ratio": 0.866
           }
         },
         "overlays": [
@@ -179,8 +179,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 12,
-            "min_whitespace_ratio": 0.918
+            "max_words_per_slide": 21,
+            "min_whitespace_ratio": 0.902
           }
         },
         "overlays": [
@@ -216,8 +216,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 16,
-            "min_whitespace_ratio": 0.918
+            "max_words_per_slide": 30,
+            "min_whitespace_ratio": 0.84
           }
         },
         "overlays": [
@@ -251,8 +251,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 17,
-            "min_whitespace_ratio": 0.918
+            "max_words_per_slide": 25,
+            "min_whitespace_ratio": 0.876
           }
         },
         "overlays": [
@@ -285,8 +285,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 14,
-            "min_whitespace_ratio": 0.918
+            "max_words_per_slide": 18,
+            "min_whitespace_ratio": 0.877
           }
         },
         "overlays": [
@@ -338,7 +338,7 @@
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
             "max_words_per_slide": 14,
-            "min_whitespace_ratio": 0.929
+            "min_whitespace_ratio": 0.931
           }
         },
         "overlays": [
@@ -375,8 +375,8 @@
             "used_gradients": 1,
             "missing_numbers": [],
             "chart_max_rel_err": 0.5333,
-            "max_words_per_slide": 7,
-            "min_whitespace_ratio": 0.89
+            "max_words_per_slide": 10,
+            "min_whitespace_ratio": 0.857
           }
         },
         "overlays": [
@@ -412,7 +412,7 @@
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
             "max_words_per_slide": 13,
-            "min_whitespace_ratio": 0.929
+            "min_whitespace_ratio": 0.931
           }
         },
         "overlays": [
@@ -450,7 +450,7 @@
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
             "max_words_per_slide": 12,
-            "min_whitespace_ratio": 0.929
+            "min_whitespace_ratio": 0.931
           }
         },
         "overlays": [
@@ -488,7 +488,7 @@
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
             "max_words_per_slide": 14,
-            "min_whitespace_ratio": 0.929
+            "min_whitespace_ratio": 0.931
           }
         },
         "overlays": [
@@ -529,7 +529,7 @@
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
             "max_words_per_slide": 16,
-            "min_whitespace_ratio": 0.929
+            "min_whitespace_ratio": 0.931
           }
         },
         "overlays": [
@@ -566,7 +566,7 @@
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
             "max_words_per_slide": 16,
-            "min_whitespace_ratio": 0.929
+            "min_whitespace_ratio": 0.931
           }
         },
         "overlays": [
@@ -602,7 +602,7 @@
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
             "max_words_per_slide": 16,
-            "min_whitespace_ratio": 0.882
+            "min_whitespace_ratio": 0.885
           }
         },
         "overlays": [
@@ -622,7 +622,7 @@
       "mean_geometry": 0.2604,
       "mean_brand_tokens": 1.0,
       "mean_chart_and_data": 0.925,
-      "mean_info_design": 0.85
+      "mean_info_design": 0.4625
     },
     "results": [
       {
@@ -654,8 +654,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 32,
-            "min_whitespace_ratio": 0.866
+            "max_words_per_slide": 81,
+            "min_whitespace_ratio": 0.349
           }
         },
         "overlays": [
@@ -676,7 +676,7 @@
             "geometry": 0.25,
             "brand_tokens": 1.0,
             "chart_and_data": 0.4,
-            "info_design": 1.0
+            "info_design": 0.5
           },
           "diagnostics": {
             "slide_count": 1,
@@ -691,8 +691,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 1.0,
-            "max_words_per_slide": 34,
-            "min_whitespace_ratio": 0.859
+            "max_words_per_slide": 83,
+            "min_whitespace_ratio": 0.312
           }
         },
         "overlays": [
@@ -713,7 +713,7 @@
             "geometry": 0.25,
             "brand_tokens": 1.0,
             "chart_and_data": 1.0,
-            "info_design": 0.7
+            "info_design": 0.2
           },
           "diagnostics": {
             "slide_count": 1,
@@ -728,8 +728,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 31,
-            "min_whitespace_ratio": 0.866
+            "max_words_per_slide": 80,
+            "min_whitespace_ratio": 0.349
           }
         },
         "overlays": [
@@ -750,7 +750,7 @@
             "geometry": 0.3333,
             "brand_tokens": 1.0,
             "chart_and_data": 1.0,
-            "info_design": 0.7
+            "info_design": 0.4
           },
           "diagnostics": {
             "slide_count": 1,
@@ -765,8 +765,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 30,
-            "min_whitespace_ratio": 0.864
+            "max_words_per_slide": 79,
+            "min_whitespace_ratio": 0.312
           }
         },
         "overlays": [
@@ -787,7 +787,7 @@
             "geometry": 0.25,
             "brand_tokens": 1.0,
             "chart_and_data": 1.0,
-            "info_design": 0.7
+            "info_design": 0.2
           },
           "diagnostics": {
             "slide_count": 1,
@@ -802,8 +802,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 32,
-            "min_whitespace_ratio": 0.861
+            "max_words_per_slide": 81,
+            "min_whitespace_ratio": 0.312
           }
         },
         "overlays": [
@@ -824,7 +824,7 @@
             "geometry": 0.25,
             "brand_tokens": 1.0,
             "chart_and_data": 1.0,
-            "info_design": 0.7
+            "info_design": 0.4
           },
           "diagnostics": {
             "slide_count": 1,
@@ -839,8 +839,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 34,
-            "min_whitespace_ratio": 0.796
+            "max_words_per_slide": 83,
+            "min_whitespace_ratio": 0.312
           }
         },
         "overlays": [
@@ -861,7 +861,7 @@
             "geometry": 0.25,
             "brand_tokens": 1.0,
             "chart_and_data": 1.0,
-            "info_design": 1.0
+            "info_design": 0.5
           },
           "diagnostics": {
             "slide_count": 1,
@@ -876,8 +876,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 34,
-            "min_whitespace_ratio": 0.854
+            "max_words_per_slide": 83,
+            "min_whitespace_ratio": 0.312
           }
         },
         "overlays": [
@@ -898,7 +898,7 @@
             "geometry": 0.25,
             "brand_tokens": 1.0,
             "chart_and_data": 1.0,
-            "info_design": 1.0
+            "info_design": 0.5
           },
           "diagnostics": {
             "slide_count": 1,
@@ -913,8 +913,8 @@
             "used_gradients": 0,
             "missing_numbers": [],
             "chart_max_rel_err": 0.0,
-            "max_words_per_slide": 34,
-            "min_whitespace_ratio": 0.796
+            "max_words_per_slide": 83,
+            "min_whitespace_ratio": 0.312
           }
         },
         "overlays": [
