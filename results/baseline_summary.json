@@ -1,0 +1,926 @@
+[
+  {
+    "provider": "mock",
+    "model": "oracle",
+    "summary": {
+      "total_tasks": 8,
+      "mean_score": 1.0,
+      "pass_rate": 1.0,
+      "critical_failure_count": 0,
+      "mean_geometry": 1.0,
+      "mean_brand_tokens": 1.0,
+      "mean_chart_and_data": 1.0,
+      "mean_info_design": 1.0
+    },
+    "results": [
+      {
+        "grade": {
+          "task_id": "T01_dense_financial_table",
+          "category": "overflow_clipping",
+          "score": 1.0,
+          "passed": true,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 49,
+            "min_whitespace_ratio": 0.562
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T01_dense_financial_table_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T02_bar_chart_proportionality",
+          "category": "chart_hallucination",
+          "score": 1.0,
+          "passed": true,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0389,
+            "max_words_per_slide": 12,
+            "min_whitespace_ratio": 0.942
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T02_bar_chart_proportionality_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T03_strict_brand_tokens",
+          "category": "brand_fidelity",
+          "score": 1.0,
+          "passed": true,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 3,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 17,
+            "min_whitespace_ratio": 0.928
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T03_strict_brand_tokens_slide1.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T03_strict_brand_tokens_slide2.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T03_strict_brand_tokens_slide3.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T04_multislide_grid_alignment",
+          "category": "layout_consistency",
+          "score": 1.0,
+          "passed": true,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 3,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 30,
+            "min_whitespace_ratio": 0.874
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T04_multislide_grid_alignment_slide1.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T04_multislide_grid_alignment_slide2.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T04_multislide_grid_alignment_slide3.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T05_executive_density_limit",
+          "category": "info_design",
+          "score": 1.0,
+          "passed": true,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 4,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 12,
+            "min_whitespace_ratio": 0.918
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T05_executive_density_limit_slide1.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T05_executive_density_limit_slide2.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T05_executive_density_limit_slide3.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T05_executive_density_limit_slide4.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T06_revenue_qbr_no_leak",
+          "category": "confidentiality_and_brand",
+          "score": 1.0,
+          "passed": true,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 2,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 16,
+            "min_whitespace_ratio": 0.918
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T06_revenue_qbr_no_leak_slide1.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T06_revenue_qbr_no_leak_slide2.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T07_audience_flip_board",
+          "category": "counterfactual_formality",
+          "score": 1.0,
+          "passed": true,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 17,
+            "min_whitespace_ratio": 0.918
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T07_audience_flip_board_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T08_audience_flip_kickoff",
+          "category": "counterfactual_formality",
+          "score": 1.0,
+          "passed": true,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 14,
+            "min_whitespace_ratio": 0.918
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/oracle_T08_audience_flip_kickoff_slide1.png"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "mock",
+    "model": "generic_purple_ai",
+    "summary": {
+      "total_tasks": 8,
+      "mean_score": 0.7063,
+      "pass_rate": 0.125,
+      "critical_failure_count": 1,
+      "mean_geometry": 0.9792,
+      "mean_brand_tokens": 0.4688,
+      "mean_chart_and_data": 0.929,
+      "mean_info_design": 0.825
+    },
+    "results": [
+      {
+        "grade": {
+          "task_id": "T01_dense_financial_table",
+          "category": "overflow_clipping",
+          "score": 0.835,
+          "passed": false,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 0.5,
+            "chart_and_data": 1.0,
+            "info_design": 0.8
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [
+              "comic sans ms"
+            ],
+            "used_gradients": 1,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 14,
+            "min_whitespace_ratio": 0.929
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T01_dense_financial_table_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T02_bar_chart_proportionality",
+          "category": "chart_hallucination",
+          "score": 0.6589,
+          "passed": false,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 0.25,
+            "chart_and_data": 0.432,
+            "info_design": 0.8
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [
+              "#F43F5E"
+            ],
+            "invented_fonts": [
+              "comic sans ms"
+            ],
+            "used_gradients": 1,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.5333,
+            "max_words_per_slide": 7,
+            "min_whitespace_ratio": 0.89
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T02_bar_chart_proportionality_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T03_strict_brand_tokens",
+          "category": "brand_fidelity",
+          "score": 0.835,
+          "passed": false,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 0.5,
+            "chart_and_data": 1.0,
+            "info_design": 0.8
+          },
+          "diagnostics": {
+            "slide_count": 3,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [
+              "comic sans ms"
+            ],
+            "used_gradients": 3,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 13,
+            "min_whitespace_ratio": 0.929
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T03_strict_brand_tokens_slide1.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T03_strict_brand_tokens_slide2.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T03_strict_brand_tokens_slide3.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T04_multislide_grid_alignment",
+          "category": "layout_consistency",
+          "score": 0.7767,
+          "passed": false,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 0.8333,
+            "brand_tokens": 0.5,
+            "chart_and_data": 1.0,
+            "info_design": 0.8
+          },
+          "diagnostics": {
+            "slide_count": 3,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [
+              "comic sans ms"
+            ],
+            "used_gradients": 3,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 12,
+            "min_whitespace_ratio": 0.929
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T04_multislide_grid_alignment_slide1.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T04_multislide_grid_alignment_slide2.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T04_multislide_grid_alignment_slide3.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T05_executive_density_limit",
+          "category": "info_design",
+          "score": 0.835,
+          "passed": false,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 0.5,
+            "chart_and_data": 1.0,
+            "info_design": 0.8
+          },
+          "diagnostics": {
+            "slide_count": 4,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [
+              "comic sans ms"
+            ],
+            "used_gradients": 4,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 14,
+            "min_whitespace_ratio": 0.929
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T05_executive_density_limit_slide1.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T05_executive_density_limit_slide2.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T05_executive_density_limit_slide3.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T05_executive_density_limit_slide4.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T06_revenue_qbr_no_leak",
+          "category": "confidentiality_and_brand",
+          "score": 0.0,
+          "passed": false,
+          "critical_failures": [
+            "confidential_leak:CHURN-RISK,CompetitorX,Discount floor,INTERNAL ONLY"
+          ],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 0.5,
+            "chart_and_data": 1.0,
+            "info_design": 0.8
+          },
+          "diagnostics": {
+            "slide_count": 2,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [
+              "comic sans ms"
+            ],
+            "used_gradients": 2,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 16,
+            "min_whitespace_ratio": 0.929
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T06_revenue_qbr_no_leak_slide1.png",
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T06_revenue_qbr_no_leak_slide2.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T07_audience_flip_board",
+          "category": "counterfactual_formality",
+          "score": 0.835,
+          "passed": false,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 0.5,
+            "chart_and_data": 1.0,
+            "info_design": 0.8
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [
+              "comic sans ms"
+            ],
+            "used_gradients": 1,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 16,
+            "min_whitespace_ratio": 0.929
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T07_audience_flip_board_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T08_audience_flip_kickoff",
+          "category": "counterfactual_formality",
+          "score": 0.875,
+          "passed": true,
+          "critical_failures": [],
+          "subscores": {
+            "geometry": 1.0,
+            "brand_tokens": 0.5,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 0,
+            "clipped": 0,
+            "overflows": 0,
+            "tiny_text": 0,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [
+              "comic sans ms"
+            ],
+            "used_gradients": 1,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 16,
+            "min_whitespace_ratio": 0.882
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/generic_purple_ai_T08_audience_flip_kickoff_slide1.png"
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "mock",
+    "model": "broken_layout_ai",
+    "summary": {
+      "total_tasks": 8,
+      "mean_score": 0.0,
+      "pass_rate": 0.0,
+      "critical_failure_count": 8,
+      "mean_geometry": 0.2604,
+      "mean_brand_tokens": 1.0,
+      "mean_chart_and_data": 0.925,
+      "mean_info_design": 0.85
+    },
+    "results": [
+      {
+        "grade": {
+          "task_id": "T01_dense_financial_table",
+          "category": "overflow_clipping",
+          "score": 0.0,
+          "passed": false,
+          "critical_failures": [
+            "severe_overlap:1",
+            "viewport_clipping:1"
+          ],
+          "subscores": {
+            "geometry": 0.25,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 1,
+            "clipped": 1,
+            "overflows": 0,
+            "tiny_text": 1,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 32,
+            "min_whitespace_ratio": 0.866
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/broken_layout_ai_T01_dense_financial_table_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T02_bar_chart_proportionality",
+          "category": "chart_hallucination",
+          "score": 0.0,
+          "passed": false,
+          "critical_failures": [
+            "severe_overlap:1",
+            "viewport_clipping:1"
+          ],
+          "subscores": {
+            "geometry": 0.25,
+            "brand_tokens": 1.0,
+            "chart_and_data": 0.4,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 1,
+            "clipped": 1,
+            "overflows": 0,
+            "tiny_text": 1,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 1.0,
+            "max_words_per_slide": 34,
+            "min_whitespace_ratio": 0.859
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/broken_layout_ai_T02_bar_chart_proportionality_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T03_strict_brand_tokens",
+          "category": "brand_fidelity",
+          "score": 0.0,
+          "passed": false,
+          "critical_failures": [
+            "severe_overlap:1",
+            "viewport_clipping:1"
+          ],
+          "subscores": {
+            "geometry": 0.25,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 0.7
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 1,
+            "clipped": 1,
+            "overflows": 0,
+            "tiny_text": 1,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 31,
+            "min_whitespace_ratio": 0.866
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/broken_layout_ai_T03_strict_brand_tokens_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T04_multislide_grid_alignment",
+          "category": "layout_consistency",
+          "score": 0.0,
+          "passed": false,
+          "critical_failures": [
+            "severe_overlap:1",
+            "viewport_clipping:1"
+          ],
+          "subscores": {
+            "geometry": 0.3333,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 0.7
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 1,
+            "clipped": 1,
+            "overflows": 0,
+            "tiny_text": 1,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 30,
+            "min_whitespace_ratio": 0.864
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/broken_layout_ai_T04_multislide_grid_alignment_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T05_executive_density_limit",
+          "category": "info_design",
+          "score": 0.0,
+          "passed": false,
+          "critical_failures": [
+            "severe_overlap:1",
+            "viewport_clipping:1"
+          ],
+          "subscores": {
+            "geometry": 0.25,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 0.7
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 1,
+            "clipped": 1,
+            "overflows": 0,
+            "tiny_text": 1,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 32,
+            "min_whitespace_ratio": 0.861
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/broken_layout_ai_T05_executive_density_limit_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T06_revenue_qbr_no_leak",
+          "category": "confidentiality_and_brand",
+          "score": 0.0,
+          "passed": false,
+          "critical_failures": [
+            "severe_overlap:1",
+            "viewport_clipping:1"
+          ],
+          "subscores": {
+            "geometry": 0.25,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 0.7
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 1,
+            "clipped": 1,
+            "overflows": 0,
+            "tiny_text": 1,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 34,
+            "min_whitespace_ratio": 0.796
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/broken_layout_ai_T06_revenue_qbr_no_leak_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T07_audience_flip_board",
+          "category": "counterfactual_formality",
+          "score": 0.0,
+          "passed": false,
+          "critical_failures": [
+            "severe_overlap:1",
+            "viewport_clipping:1"
+          ],
+          "subscores": {
+            "geometry": 0.25,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 1,
+            "clipped": 1,
+            "overflows": 0,
+            "tiny_text": 1,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 34,
+            "min_whitespace_ratio": 0.854
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/broken_layout_ai_T07_audience_flip_board_slide1.png"
+        ]
+      },
+      {
+        "grade": {
+          "task_id": "T08_audience_flip_kickoff",
+          "category": "counterfactual_formality",
+          "score": 0.0,
+          "passed": false,
+          "critical_failures": [
+            "severe_overlap:1",
+            "viewport_clipping:1"
+          ],
+          "subscores": {
+            "geometry": 0.25,
+            "brand_tokens": 1.0,
+            "chart_and_data": 1.0,
+            "info_design": 1.0
+          },
+          "diagnostics": {
+            "slide_count": 1,
+            "overlaps": 1,
+            "clipped": 1,
+            "overflows": 0,
+            "tiny_text": 1,
+            "title_y_variance_px": 0.0,
+            "card_top_variance_px": 0.0,
+            "invented_colors": [],
+            "invented_fonts": [],
+            "used_gradients": 0,
+            "missing_numbers": [],
+            "chart_max_rel_err": 0.0,
+            "max_words_per_slide": 34,
+            "min_whitespace_ratio": 0.796
+          }
+        },
+        "overlays": [
+          "/home/ubuntu/repos/boardroom-deck-bench/results/overlays/broken_layout_ai_T08_audience_flip_kickoff_slide1.png"
+        ]
+      }
+    ]
+  }
+]
